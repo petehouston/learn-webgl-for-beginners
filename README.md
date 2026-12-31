@@ -98,6 +98,9 @@ A few things to know:
 | 50 | [How to Select 3D Objects With the Mouse in WebGL](https://blog.petehouston.com/posts/webgl-mouse-picking) | [`50-webgl-mouse-picking`](50-webgl-mouse-picking) | Color ids, reading one pixel, rays against boxes and spheres, hover and click |
 | 51 | [How to Save a WebGL Canvas as an Image](https://blog.petehouston.com/posts/save-webgl-canvas-image) | [`51-save-webgl-canvas-image`](51-save-webgl-canvas-image) | Screenshots, empty pictures, large sizes and video |
 | 52 | [How to Organize a WebGL Project](https://blog.petehouston.com/posts/organize-webgl-project) | [`52-organize-webgl-project`](52-organize-webgl-project) | Vite, TypeScript, shader files, small classes and freeing GPU memory |
+| 53 | [How to Debug WebGL Step by Step](https://blog.petehouston.com/posts/debug-webgl) | [`53-debug-webgl`](53-debug-webgl) | getError, shader logs, colors as a debugger, reading values and Spector.js |
+| 54 | [How to Make WebGL Run Faster](https://blog.petehouston.com/posts/webgl-performance) | [`54-webgl-performance`](54-webgl-performance) | Measuring, draw calls, state changes, culling, overdraw, textures and phones |
+| 55 | [How to Fix Common WebGL Errors](https://blog.petehouston.com/posts/webgl-common-errors) | [`55-webgl-common-errors`](55-webgl-common-errors) | Black screens, missing textures and the usual messages, with their fixes |
 
 ## Models, pictures and data
 
