@@ -94,6 +94,8 @@ A few things to know:
 | 46 | [Particles With Transform Feedback in WebGL](https://blog.petehouston.com/posts/webgl-transform-feedback-particles) | [`46-webgl-transform-feedback-particles`](46-webgl-transform-feedback-particles) | Two swapping buffers, a fountain, and a fire with sparks |
 | 47 | [How to Load 3D Models in WebGL](https://blog.petehouston.com/posts/webgl-load-3d-models) | [`47-webgl-load-3d-models`](47-webgl-load-3d-models) | An OBJ reader, a glTF loader, materials, and compressed files |
 | 48 | [How to Animate 3D Models in WebGL](https://blog.petehouston.com/posts/webgl-animate-3d-models) | [`48-webgl-animate-3d-models`](48-webgl-animate-3d-models) | Keyframes, bones, skinning in the shader, and blending two clips |
+| 49 | [How to Draw Text in WebGL](https://blog.petehouston.com/posts/webgl-text) | [`49-webgl-text`](49-webgl-text) | HTML labels, canvas text, and letters made of distance fields |
+| 50 | [How to Select 3D Objects With the Mouse in WebGL](https://blog.petehouston.com/posts/webgl-mouse-picking) | [`50-webgl-mouse-picking`](50-webgl-mouse-picking) | Color ids, reading one pixel, rays against boxes and spheres, hover and click |
 
 ## Models, pictures and data
 
