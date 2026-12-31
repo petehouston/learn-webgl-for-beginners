@@ -57,6 +57,8 @@ A few things to know:
 | 9 | [Vertex Array Objects in WebGL](https://blog.petehouston.com/posts/webgl-vertex-array-objects) | [`09-webgl-vertex-array-objects`](09-webgl-vertex-array-objects) | One container per shape that remembers all attribute settings |
 | 10 | [Uniforms in WebGL](https://blog.petehouston.com/posts/webgl-uniforms) | [`10-webgl-uniforms`](10-webgl-uniforms) | Values from JavaScript for the shader: types, arrays, time and mistakes |
 | 11 | [How to Pass Data Between Shaders in WebGL](https://blog.petehouston.com/posts/webgl-pass-data-between-shaders) | [`11-webgl-pass-data-between-shaders`](11-webgl-pass-data-between-shaders) | Outputs and inputs, interpolation, flat values and matching names |
+| 12 | [Index Buffers in WebGL](https://blog.petehouston.com/posts/webgl-index-buffers) | [`12-webgl-index-buffers`](12-webgl-index-buffers) | Shared corners, index types, a wavy grid and a mesh helper |
+| 13 | [Drawing Modes in WebGL](https://blog.petehouston.com/posts/webgl-points-lines-triangles) | [`13-webgl-points-lines-triangles`](13-webgl-points-lines-triangles) | The seven drawing modes, round points and thick lines |
 
 ## Models, pictures and data
 
