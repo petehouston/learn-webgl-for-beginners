@@ -78,6 +78,9 @@ A few things to know:
 | 30 | [How to Use Multiple Textures in WebGL](https://blog.petehouston.com/posts/webgl-multiple-textures) | [`30-webgl-multiple-textures`](30-webgl-multiple-textures) | Texture units, mixing with masks, atlases and texture arrays |
 | 31 | [Canvas and Video Textures in WebGL](https://blog.petehouston.com/posts/webgl-canvas-video-data-textures) | [`31-webgl-canvas-video-data-textures`](31-webgl-canvas-video-data-textures) | Live pictures from a 2D canvas, video frames and values from an array |
 | 32 | [Transparency and Blending in WebGL](https://blog.petehouston.com/posts/webgl-transparency-blending) | [`32-webgl-transparency-blending`](32-webgl-transparency-blending) | Blend functions, premultiplied alpha, sorting, glow and transparent pages |
+| 33 | [Basic Lighting in WebGL](https://blog.petehouston.com/posts/webgl-lighting) | [`33-webgl-lighting`](33-webgl-lighting) | Ambient and directional light, normals, and light per vertex or per pixel |
+| 34 | [Point Lights and Spotlights in WebGL](https://blog.petehouston.com/posts/webgl-point-lights-spotlights) | [`34-webgl-point-lights-spotlights`](34-webgl-point-lights-spotlights) | Lamps with a place, falloff, cones with soft edges, and several lights at once |
+| 35 | [Materials and Reflections in WebGL](https://blog.petehouston.com/posts/webgl-materials-reflections) | [`35-webgl-materials-reflections`](35-webgl-materials-reflections) | Highlights, roughness, specular maps, metal, and a first look at PBR |
 
 ## Models, pictures and data
 
