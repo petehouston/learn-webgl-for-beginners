@@ -53,6 +53,8 @@ A few things to know:
 | 5 | [Shaders and Programs in WebGL](https://blog.petehouston.com/posts/webgl-shaders-programs) | [`05-webgl-shaders-programs`](05-webgl-shaders-programs) | Compile, link, read the error log, and a reusable helper |
 | 6 | [GLSL Syntax and Data Types](https://blog.petehouston.com/posts/glsl-syntax-data-types) | [`06-glsl-syntax-data-types`](06-glsl-syntax-data-types) | Numbers, vectors, matrices, swizzling, arrays and structs |
 | 7 | [GLSL Functions and Control Flow](https://blog.petehouston.com/posts/glsl-functions-control-flow) | [`07-glsl-functions-control-flow`](07-glsl-functions-control-flow) | Own functions, conditions, loops, discard and the most used built-ins |
+| 8 | [Attributes and Vertex Buffers in WebGL](https://blog.petehouston.com/posts/webgl-attributes-vertex-buffers) | [`08-webgl-attributes-vertex-buffers`](08-webgl-attributes-vertex-buffers) | Typed arrays, attribute pointers, stride, offset and usage hints |
+| 9 | [Vertex Array Objects in WebGL](https://blog.petehouston.com/posts/webgl-vertex-array-objects) | [`09-webgl-vertex-array-objects`](09-webgl-vertex-array-objects) | One container per shape that remembers all attribute settings |
 
 ## Models, pictures and data
 
