@@ -73,6 +73,10 @@ A few things to know:
 | 25 | [Cameras in WebGL](https://blog.petehouston.com/posts/webgl-cameras) | [`25-webgl-cameras`](25-webgl-cameras) | The view matrix, a lookAt function, and several views on one canvas |
 | 26 | [How to Add Camera Controls in WebGL](https://blog.petehouston.com/posts/webgl-camera-controls) | [`26-webgl-camera-controls`](26-webgl-camera-controls) | Orbit, zoom, pan and first-person controls for mouse, touch and keys |
 | 27 | [Scene Graphs in WebGL](https://blog.petehouston.com/posts/webgl-scene-graph) | [`27-webgl-scene-graph`](27-webgl-scene-graph) | Parents, children, local and world matrices, a solar system and a robot arm |
+| 28 | [Textures in WebGL](https://blog.petehouston.com/posts/webgl-textures) | [`28-webgl-textures`](28-webgl-textures) | Load an image, put it onto a shape, and avoid upside-down and black pictures |
+| 29 | [Texture Filtering and Mipmaps in WebGL](https://blog.petehouston.com/posts/webgl-texture-filtering-mipmaps) | [`29-webgl-texture-filtering-mipmaps`](29-webgl-texture-filtering-mipmaps) | Nearest, linear, mipmaps, wrapping, sharper floors and pixel art |
+| 30 | [How to Use Multiple Textures in WebGL](https://blog.petehouston.com/posts/webgl-multiple-textures) | [`30-webgl-multiple-textures`](30-webgl-multiple-textures) | Texture units, mixing with masks, atlases and texture arrays |
+| 31 | [Canvas and Video Textures in WebGL](https://blog.petehouston.com/posts/webgl-canvas-video-data-textures) | [`31-webgl-canvas-video-data-textures`](31-webgl-canvas-video-data-textures) | Live pictures from a 2D canvas, video frames and values from an array |
 
 ## Models, pictures and data
 
