@@ -61,6 +61,9 @@ A few things to know:
 | 13 | [Drawing Modes in WebGL](https://blog.petehouston.com/posts/webgl-points-lines-triangles) | [`13-webgl-points-lines-triangles`](13-webgl-points-lines-triangles) | The seven drawing modes, round points and thick lines |
 | 14 | [Colors and Gradients in WebGL](https://blog.petehouston.com/posts/webgl-colors-gradients) | [`14-webgl-colors-gradients`](14-webgl-colors-gradients) | RGB, mixing, linear light and sRGB, and gradients in a shader |
 | 15 | [How to Create Patterns With Fragment Shaders](https://blog.petehouston.com/posts/fragment-shader-patterns) | [`15-fragment-shader-patterns`](15-fragment-shader-patterns) | Stripes, tiles, distance shapes, random values and noise |
+| 16 | [Animation in WebGL](https://blog.petehouston.com/posts/webgl-animation) | [`16-webgl-animation`](16-webgl-animation) | The loop, delta time, clearing, pausing and reduced motion |
+| 17 | [How to Resize a WebGL Canvas](https://blog.petehouston.com/posts/resize-webgl-canvas) | [`17-resize-webgl-canvas`](17-resize-webgl-canvas) | CSS size and drawing size, sharp screens, ResizeObserver and full screen |
+| 18 | [Mouse and Keyboard Input in WebGL](https://blog.petehouston.com/posts/webgl-mouse-keyboard-touch-input) | [`18-webgl-mouse-keyboard-touch-input`](18-webgl-mouse-keyboard-touch-input) | Pointer positions, keys held down, dragging, zoom and pinch |
 
 ## Models, pictures and data
 
