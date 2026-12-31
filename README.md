@@ -1,0 +1,61 @@
+# Learn WebGL for Beginners
+
+All the code from [Learn WebGL for Beginners](https://blog.petehouston.com/series/learn-webgl-for-beginners), a series on [my blog](https://blog.petehouston.com). It starts with one triangle and goes on to complete projects: a photo editor, an interactive globe, a terrain explorer and a 3D maze game. No 3D engine and no math package, only WebGL 2 and JavaScript. There is one folder for each post.
+
+## What you will learn
+
+- **The basics:** the graphics pipeline, coordinates, state, buffers, uniforms and colors
+- **Shaders:** GLSL from the first line to patterns, noise and distance shapes
+- **Math:** vectors, matrices, quaternions, projection and cameras, all written by hand
+- **The look:** textures, transparency, lights, materials, normal maps, reflections, fog and shadows
+- **Effects:** framebuffers, blur, bloom, the stencil buffer, antialiasing and particles
+- **Models:** an OBJ reader, a glTF loader, clips and characters with bones
+- **Everyday tasks:** text, picking, screenshots, project structure, debugging, performance, common errors and publishing
+
+## Run the code
+
+You need [Node.js](https://nodejs.org/). Then:
+
+```bash
+git clone https://github.com/petehouston/learn-webgl-for-beginners.git
+cd learn-webgl-for-beginners
+npm install
+npm run dev
+```
+
+Open the address that appears in the terminal, and choose an example from the list.
+
+The four projects at the end and the snow globe in `52-organize-webgl-project` stand on their own, so that you can copy one and go on from there. Each has its own `package.json`:
+
+```bash
+cd 60-webgl-maze-game
+npm install
+npm run dev
+```
+
+The post [How to Set Up WebGL and Draw Your First Triangle](https://blog.petehouston.com/posts/set-up-webgl-first-triangle) explains the editor, the local server and all of these steps.
+
+A few things to know:
+
+- The code needs WebGL 2. All current browsers have it.
+- [`lib`](lib) holds the small helpers that the posts build one after the other, such as `program.js`, `mat4.js` and `gltf.js`. The examples import them from there.
+- [`public`](public) holds the models, pictures and sounds that several posts share.
+- Some examples show a mistake on purpose, together with the message in the console. The README of the folder says so.
+
+## All posts
+
+| # | Post | Code | Summary |
+|---|---|---|---|
+| 1 | [How to Set Up WebGL and Draw Your First Triangle](https://blog.petehouston.com/posts/set-up-webgl-first-triangle) | [`01-set-up-webgl-first-triangle`](01-set-up-webgl-first-triangle) | An editor, a local server, a canvas and the first complete program |
+| 2 | [How the WebGL Graphics Pipeline Works](https://blog.petehouston.com/posts/webgl-graphics-pipeline) | [`02-webgl-graphics-pipeline`](02-webgl-graphics-pipeline) | The way from numbers to pixels, stage by stage |
+
+## Models, pictures and data
+
+- The van, the island, the chair, the textures, the photos, the music and the video were made for this series. The Blender files of the van and the island are in [`art`](art). Use them in your own projects as you like.
+- The robot in `public/models/robot.glb` is by Tomás Laulhé, with changes by Don McCurdy, and comes from the [examples of Three.js](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive) (CC0).
+- The transcoder in `public/basis` is from [Basis Universal](https://github.com/BinomialLLC/basis_universal) by Binomial (Apache License 2.0).
+- The pictures of the Earth are made from NASA's Blue Marble and Black Marble (public domain), as packaged with [three-globe](https://github.com/vasturiano/three-globe). The cities are from [GeoNames](https://www.geonames.org/) (CC BY 4.0), the borders from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
+
+## Having a question?
+
+If you have any question, open an issue on this repo or send me a message through the [contact page](https://blog.petehouston.com/contact) on my blog.
