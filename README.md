@@ -77,6 +77,7 @@ A few things to know:
 | 29 | [Texture Filtering and Mipmaps in WebGL](https://blog.petehouston.com/posts/webgl-texture-filtering-mipmaps) | [`29-webgl-texture-filtering-mipmaps`](29-webgl-texture-filtering-mipmaps) | Nearest, linear, mipmaps, wrapping, sharper floors and pixel art |
 | 30 | [How to Use Multiple Textures in WebGL](https://blog.petehouston.com/posts/webgl-multiple-textures) | [`30-webgl-multiple-textures`](30-webgl-multiple-textures) | Texture units, mixing with masks, atlases and texture arrays |
 | 31 | [Canvas and Video Textures in WebGL](https://blog.petehouston.com/posts/webgl-canvas-video-data-textures) | [`31-webgl-canvas-video-data-textures`](31-webgl-canvas-video-data-textures) | Live pictures from a 2D canvas, video frames and values from an array |
+| 32 | [Transparency and Blending in WebGL](https://blog.petehouston.com/posts/webgl-transparency-blending) | [`32-webgl-transparency-blending`](32-webgl-transparency-blending) | Blend functions, premultiplied alpha, sorting, glow and transparent pages |
 
 ## Models, pictures and data
 
