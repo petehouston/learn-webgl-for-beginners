@@ -81,6 +81,9 @@ A few things to know:
 | 33 | [Basic Lighting in WebGL](https://blog.petehouston.com/posts/webgl-lighting) | [`33-webgl-lighting`](33-webgl-lighting) | Ambient and directional light, normals, and light per vertex or per pixel |
 | 34 | [Point Lights and Spotlights in WebGL](https://blog.petehouston.com/posts/webgl-point-lights-spotlights) | [`34-webgl-point-lights-spotlights`](34-webgl-point-lights-spotlights) | Lamps with a place, falloff, cones with soft edges, and several lights at once |
 | 35 | [Materials and Reflections in WebGL](https://blog.petehouston.com/posts/webgl-materials-reflections) | [`35-webgl-materials-reflections`](35-webgl-materials-reflections) | Highlights, roughness, specular maps, metal, and a first look at PBR |
+| 36 | [Normal Maps in WebGL](https://blog.petehouston.com/posts/webgl-normal-maps) | [`36-webgl-normal-maps`](36-webgl-normal-maps) | Fake bumps with a texture, tangents, reading the map, and typical mistakes |
+| 37 | [Cube Maps and Skyboxes in WebGL](https://blog.petehouston.com/posts/webgl-cube-maps-skybox) | [`37-webgl-cube-maps-skybox`](37-webgl-cube-maps-skybox) | Six pictures for a sky, reflections on metal, and light bent by glass |
+| 38 | [How to Add Fog in WebGL](https://blog.petehouston.com/posts/webgl-fog) | [`38-webgl-fog`](38-webgl-fog) | Linear, exponential and height fog, and how to match the background |
 
 ## Models, pictures and data
 
