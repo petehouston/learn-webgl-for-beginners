@@ -96,6 +96,8 @@ A few things to know:
 | 48 | [How to Animate 3D Models in WebGL](https://blog.petehouston.com/posts/webgl-animate-3d-models) | [`48-webgl-animate-3d-models`](48-webgl-animate-3d-models) | Keyframes, bones, skinning in the shader, and blending two clips |
 | 49 | [How to Draw Text in WebGL](https://blog.petehouston.com/posts/webgl-text) | [`49-webgl-text`](49-webgl-text) | HTML labels, canvas text, and letters made of distance fields |
 | 50 | [How to Select 3D Objects With the Mouse in WebGL](https://blog.petehouston.com/posts/webgl-mouse-picking) | [`50-webgl-mouse-picking`](50-webgl-mouse-picking) | Color ids, reading one pixel, rays against boxes and spheres, hover and click |
+| 51 | [How to Save a WebGL Canvas as an Image](https://blog.petehouston.com/posts/save-webgl-canvas-image) | [`51-save-webgl-canvas-image`](51-save-webgl-canvas-image) | Screenshots, empty pictures, large sizes and video |
+| 52 | [How to Organize a WebGL Project](https://blog.petehouston.com/posts/organize-webgl-project) | [`52-organize-webgl-project`](52-organize-webgl-project) | Vite, TypeScript, shader files, small classes and freeing GPU memory |
 
 ## Models, pictures and data
 
