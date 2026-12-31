@@ -86,6 +86,8 @@ A few things to know:
 | 38 | [How to Add Fog in WebGL](https://blog.petehouston.com/posts/webgl-fog) | [`38-webgl-fog`](38-webgl-fog) | Linear, exponential and height fog, and how to match the background |
 | 39 | [Framebuffers in WebGL](https://blog.petehouston.com/posts/webgl-framebuffers) | [`39-webgl-framebuffers`](39-webgl-framebuffers) | Draw into a texture, depth for it, completeness, several outputs and resizing |
 | 40 | [Post-Processing Effects in WebGL](https://blog.petehouston.com/posts/webgl-post-processing) | [`40-webgl-post-processing`](40-webgl-post-processing) | A full-screen triangle, grayscale, blur, bloom, vignette and chains of effects |
+| 41 | [Shadows in WebGL](https://blog.petehouston.com/posts/webgl-shadows) | [`41-webgl-shadows`](41-webgl-shadows) | Shadow maps step by step, bias, soft edges and the shadow area |
+| 42 | [The Stencil Buffer in WebGL](https://blog.petehouston.com/posts/webgl-stencil-buffer) | [`42-webgl-stencil-buffer`](42-webgl-stencil-buffer) | Masks, outlines, a mirror and a portal with the stencil buffer |
 
 ## Models, pictures and data
 
