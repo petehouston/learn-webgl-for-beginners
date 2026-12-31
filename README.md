@@ -88,6 +88,7 @@ A few things to know:
 | 40 | [Post-Processing Effects in WebGL](https://blog.petehouston.com/posts/webgl-post-processing) | [`40-webgl-post-processing`](40-webgl-post-processing) | A full-screen triangle, grayscale, blur, bloom, vignette and chains of effects |
 | 41 | [Shadows in WebGL](https://blog.petehouston.com/posts/webgl-shadows) | [`41-webgl-shadows`](41-webgl-shadows) | Shadow maps step by step, bias, soft edges and the shadow area |
 | 42 | [The Stencil Buffer in WebGL](https://blog.petehouston.com/posts/webgl-stencil-buffer) | [`42-webgl-stencil-buffer`](42-webgl-stencil-buffer) | Masks, outlines, a mirror and a portal with the stencil buffer |
+| 43 | [Antialiasing in WebGL](https://blog.petehouston.com/posts/webgl-antialiasing) | [`43-webgl-antialiasing`](43-webgl-antialiasing) | The context option, multisampled renderbuffers, and smooth edges in a shader |
 
 ## Models, pictures and data
 
