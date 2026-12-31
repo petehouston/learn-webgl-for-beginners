@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Photo, blurred copy and mask</title>
+    <style>
+      body { margin: 0; background: #1d1b19; color: #fff; font: 600 17px system-ui, sans-serif; }
+      canvas { display: block; }
+      p { position: fixed; top: 226px; margin: 0; width: 320px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <canvas id="canvas" width="960" height="260"></canvas>
+    <p style="left: 0">The photo</p>
+    <p style="left: 320px">The blurred copy</p>
+    <p style="left: 640px">The mask</p>
+    <script type="module" src="./passes.js"></script>
+  </body>
+</html>

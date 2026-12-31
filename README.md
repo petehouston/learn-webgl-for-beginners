@@ -102,6 +102,7 @@ A few things to know:
 | 54 | [How to Make WebGL Run Faster](https://blog.petehouston.com/posts/webgl-performance) | [`54-webgl-performance`](54-webgl-performance) | Measuring, draw calls, state changes, culling, overdraw, textures and phones |
 | 55 | [How to Fix Common WebGL Errors](https://blog.petehouston.com/posts/webgl-common-errors) | [`55-webgl-common-errors`](55-webgl-common-errors) | Black screens, missing textures and the usual messages, with their fixes |
 | 56 | [How to Publish a WebGL App](https://blog.petehouston.com/posts/publish-webgl-app) | [`56-publish-webgl-app`](56-publish-webgl-app) | Build, compressed textures, loading screen, lost contexts, fallback and accessibility |
+| 57 | [How to Build a Photo Editor in WebGL](https://blog.petehouston.com/posts/webgl-photo-editor) | [`57-webgl-photo-editor`](57-webgl-photo-editor) | One shader for all changes, looks, curves, cropping, brush masks, undo and export |
 
 ## Models, pictures and data
 
