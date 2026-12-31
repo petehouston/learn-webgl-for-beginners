@@ -84,6 +84,8 @@ A few things to know:
 | 36 | [Normal Maps in WebGL](https://blog.petehouston.com/posts/webgl-normal-maps) | [`36-webgl-normal-maps`](36-webgl-normal-maps) | Fake bumps with a texture, tangents, reading the map, and typical mistakes |
 | 37 | [Cube Maps and Skyboxes in WebGL](https://blog.petehouston.com/posts/webgl-cube-maps-skybox) | [`37-webgl-cube-maps-skybox`](37-webgl-cube-maps-skybox) | Six pictures for a sky, reflections on metal, and light bent by glass |
 | 38 | [How to Add Fog in WebGL](https://blog.petehouston.com/posts/webgl-fog) | [`38-webgl-fog`](38-webgl-fog) | Linear, exponential and height fog, and how to match the background |
+| 39 | [Framebuffers in WebGL](https://blog.petehouston.com/posts/webgl-framebuffers) | [`39-webgl-framebuffers`](39-webgl-framebuffers) | Draw into a texture, depth for it, completeness, several outputs and resizing |
+| 40 | [Post-Processing Effects in WebGL](https://blog.petehouston.com/posts/webgl-post-processing) | [`40-webgl-post-processing`](40-webgl-post-processing) | A full-screen triangle, grayscale, blur, bloom, vignette and chains of effects |
 
 ## Models, pictures and data
 
