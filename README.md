@@ -103,6 +103,7 @@ A few things to know:
 | 55 | [How to Fix Common WebGL Errors](https://blog.petehouston.com/posts/webgl-common-errors) | [`55-webgl-common-errors`](55-webgl-common-errors) | Black screens, missing textures and the usual messages, with their fixes |
 | 56 | [How to Publish a WebGL App](https://blog.petehouston.com/posts/publish-webgl-app) | [`56-publish-webgl-app`](56-publish-webgl-app) | Build, compressed textures, loading screen, lost contexts, fallback and accessibility |
 | 57 | [How to Build a Photo Editor in WebGL](https://blog.petehouston.com/posts/webgl-photo-editor) | [`57-webgl-photo-editor`](57-webgl-photo-editor) | One shader for all changes, looks, curves, cropping, brush masks, undo and export |
+| 58 | [How to Build an Interactive Globe in WebGL](https://blog.petehouston.com/posts/webgl-interactive-globe) | [`58-webgl-interactive-globe`](58-webgl-interactive-globe) | Real sunlight, city lights, clouds, atmosphere, 579 cities, search, arcs and camera flights |
 
 ## Models, pictures and data
 

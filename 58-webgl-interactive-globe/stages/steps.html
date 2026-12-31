@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <base href="../" />
+    <title>The Earth in four steps</title>
+    <style>
+      body { margin: 0; background: #05070f; color: #fff; font: 600 17px system-ui, sans-serif; }
+      canvas { display: block; }
+      p { position: fixed; top: 246px; margin: 0; width: 250px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <canvas id="canvas" width="1000" height="280"></canvas>
+    <p style="left: 0">The photo of the day</p>
+    <p style="left: 250px">Sun and mountains</p>
+    <p style="left: 500px">City lights</p>
+    <p style="left: 750px">Clouds and air</p>
+    <script type="module" src="./stages/steps.js"></script>
+  </body>
+</html>

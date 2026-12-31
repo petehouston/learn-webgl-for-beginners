@@ -1,0 +1,7 @@
+earth/day.webp, night.webp, height.webp, water.webp, clouds.webp
+  Made from the Blue Marble and Black Marble images of NASA Earth Observatory (public domain),
+  as packaged with three-globe (MIT license).
+cities.json
+  From GeoNames (geonames.org), Creative Commons Attribution 4.0.
+borders.bin
+  From Natural Earth (public domain).
