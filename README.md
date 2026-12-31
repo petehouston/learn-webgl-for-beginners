@@ -69,6 +69,9 @@ A few things to know:
 | 21 | [How to Move and Rotate Shapes in WebGL](https://blog.petehouston.com/posts/webgl-move-rotate-scale) | [`21-webgl-move-rotate-scale`](21-webgl-move-rotate-scale) | The model matrix in 2D and 3D, turning around a point, quaternions |
 | 22 | [3D Shapes in WebGL](https://blog.petehouston.com/posts/webgl-3d-shapes) | [`22-webgl-3d-shapes`](22-webgl-3d-shapes) | Cube, sphere, plane, cylinder and torus with normals and coordinates |
 | 23 | [Depth Testing and Face Culling in WebGL](https://blog.petehouston.com/posts/webgl-depth-testing-face-culling) | [`23-webgl-depth-testing-face-culling`](23-webgl-depth-testing-face-culling) | The depth buffer, winding order, back faces and flickering surfaces |
+| 24 | [Perspective and Orthographic Projection in WebGL](https://blog.petehouston.com/posts/webgl-perspective-orthographic-projection) | [`24-webgl-perspective-orthographic-projection`](24-webgl-perspective-orthographic-projection) | Field of view, near and far planes, and the divide by w |
+| 25 | [Cameras in WebGL](https://blog.petehouston.com/posts/webgl-cameras) | [`25-webgl-cameras`](25-webgl-cameras) | The view matrix, a lookAt function, and several views on one canvas |
+| 26 | [How to Add Camera Controls in WebGL](https://blog.petehouston.com/posts/webgl-camera-controls) | [`26-webgl-camera-controls`](26-webgl-camera-controls) | Orbit, zoom, pan and first-person controls for mouse, touch and keys |
 
 ## Models, pictures and data
 
