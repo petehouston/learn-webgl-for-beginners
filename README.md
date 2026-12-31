@@ -55,6 +55,8 @@ A few things to know:
 | 7 | [GLSL Functions and Control Flow](https://blog.petehouston.com/posts/glsl-functions-control-flow) | [`07-glsl-functions-control-flow`](07-glsl-functions-control-flow) | Own functions, conditions, loops, discard and the most used built-ins |
 | 8 | [Attributes and Vertex Buffers in WebGL](https://blog.petehouston.com/posts/webgl-attributes-vertex-buffers) | [`08-webgl-attributes-vertex-buffers`](08-webgl-attributes-vertex-buffers) | Typed arrays, attribute pointers, stride, offset and usage hints |
 | 9 | [Vertex Array Objects in WebGL](https://blog.petehouston.com/posts/webgl-vertex-array-objects) | [`09-webgl-vertex-array-objects`](09-webgl-vertex-array-objects) | One container per shape that remembers all attribute settings |
+| 10 | [Uniforms in WebGL](https://blog.petehouston.com/posts/webgl-uniforms) | [`10-webgl-uniforms`](10-webgl-uniforms) | Values from JavaScript for the shader: types, arrays, time and mistakes |
+| 11 | [How to Pass Data Between Shaders in WebGL](https://blog.petehouston.com/posts/webgl-pass-data-between-shaders) | [`11-webgl-pass-data-between-shaders`](11-webgl-pass-data-between-shaders) | Outputs and inputs, interpolation, flat values and matching names |
 
 ## Models, pictures and data
 
