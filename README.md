@@ -50,6 +50,9 @@ A few things to know:
 | 2 | [How the WebGL Graphics Pipeline Works](https://blog.petehouston.com/posts/webgl-graphics-pipeline) | [`02-webgl-graphics-pipeline`](02-webgl-graphics-pipeline) | The way from numbers to pixels, stage by stage |
 | 3 | [Coordinates and Clip Space in WebGL](https://blog.petehouston.com/posts/webgl-coordinates-clip-space) | [`03-webgl-coordinates-clip-space`](03-webgl-coordinates-clip-space) | From -1 to 1, pixels, the viewport, clipping and the scissor box |
 | 4 | [How State Works in WebGL](https://blog.petehouston.com/posts/webgl-state) | [`04-webgl-state`](04-webgl-state) | Why one drawing breaks another, and how to avoid it |
+| 5 | [Shaders and Programs in WebGL](https://blog.petehouston.com/posts/webgl-shaders-programs) | [`05-webgl-shaders-programs`](05-webgl-shaders-programs) | Compile, link, read the error log, and a reusable helper |
+| 6 | [GLSL Syntax and Data Types](https://blog.petehouston.com/posts/glsl-syntax-data-types) | [`06-glsl-syntax-data-types`](06-glsl-syntax-data-types) | Numbers, vectors, matrices, swizzling, arrays and structs |
+| 7 | [GLSL Functions and Control Flow](https://blog.petehouston.com/posts/glsl-functions-control-flow) | [`07-glsl-functions-control-flow`](07-glsl-functions-control-flow) | Own functions, conditions, loops, discard and the most used built-ins |
 
 ## Models, pictures and data
 
