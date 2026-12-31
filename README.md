@@ -89,6 +89,9 @@ A few things to know:
 | 41 | [Shadows in WebGL](https://blog.petehouston.com/posts/webgl-shadows) | [`41-webgl-shadows`](41-webgl-shadows) | Shadow maps step by step, bias, soft edges and the shadow area |
 | 42 | [The Stencil Buffer in WebGL](https://blog.petehouston.com/posts/webgl-stencil-buffer) | [`42-webgl-stencil-buffer`](42-webgl-stencil-buffer) | Masks, outlines, a mirror and a portal with the stencil buffer |
 | 43 | [Antialiasing in WebGL](https://blog.petehouston.com/posts/webgl-antialiasing) | [`43-webgl-antialiasing`](43-webgl-antialiasing) | The context option, multisampled renderbuffers, and smooth edges in a shader |
+| 44 | [Instanced Drawing in WebGL](https://blog.petehouston.com/posts/webgl-instanced-drawing) | [`44-webgl-instanced-drawing`](44-webgl-instanced-drawing) | One call for thousands of copies, a forest, and a crowd of moving cubes |
+| 45 | [Uniform Buffers in WebGL](https://blog.petehouston.com/posts/webgl-uniform-buffers) | [`45-webgl-uniform-buffers`](45-webgl-uniform-buffers) | Shared data for all shaders, the std140 layout, binding points and updates |
+| 46 | [Particles With Transform Feedback in WebGL](https://blog.petehouston.com/posts/webgl-transform-feedback-particles) | [`46-webgl-transform-feedback-particles`](46-webgl-transform-feedback-particles) | Two swapping buffers, a fountain, and a fire with sparks |
 
 ## Models, pictures and data
 
