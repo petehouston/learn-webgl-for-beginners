@@ -72,6 +72,7 @@ A few things to know:
 | 24 | [Perspective and Orthographic Projection in WebGL](https://blog.petehouston.com/posts/webgl-perspective-orthographic-projection) | [`24-webgl-perspective-orthographic-projection`](24-webgl-perspective-orthographic-projection) | Field of view, near and far planes, and the divide by w |
 | 25 | [Cameras in WebGL](https://blog.petehouston.com/posts/webgl-cameras) | [`25-webgl-cameras`](25-webgl-cameras) | The view matrix, a lookAt function, and several views on one canvas |
 | 26 | [How to Add Camera Controls in WebGL](https://blog.petehouston.com/posts/webgl-camera-controls) | [`26-webgl-camera-controls`](26-webgl-camera-controls) | Orbit, zoom, pan and first-person controls for mouse, touch and keys |
+| 27 | [Scene Graphs in WebGL](https://blog.petehouston.com/posts/webgl-scene-graph) | [`27-webgl-scene-graph`](27-webgl-scene-graph) | Parents, children, local and world matrices, a solar system and a robot arm |
 
 ## Models, pictures and data
 
