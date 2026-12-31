@@ -59,6 +59,8 @@ A few things to know:
 | 11 | [How to Pass Data Between Shaders in WebGL](https://blog.petehouston.com/posts/webgl-pass-data-between-shaders) | [`11-webgl-pass-data-between-shaders`](11-webgl-pass-data-between-shaders) | Outputs and inputs, interpolation, flat values and matching names |
 | 12 | [Index Buffers in WebGL](https://blog.petehouston.com/posts/webgl-index-buffers) | [`12-webgl-index-buffers`](12-webgl-index-buffers) | Shared corners, index types, a wavy grid and a mesh helper |
 | 13 | [Drawing Modes in WebGL](https://blog.petehouston.com/posts/webgl-points-lines-triangles) | [`13-webgl-points-lines-triangles`](13-webgl-points-lines-triangles) | The seven drawing modes, round points and thick lines |
+| 14 | [Colors and Gradients in WebGL](https://blog.petehouston.com/posts/webgl-colors-gradients) | [`14-webgl-colors-gradients`](14-webgl-colors-gradients) | RGB, mixing, linear light and sRGB, and gradients in a shader |
+| 15 | [How to Create Patterns With Fragment Shaders](https://blog.petehouston.com/posts/fragment-shader-patterns) | [`15-fragment-shader-patterns`](15-fragment-shader-patterns) | Stripes, tiles, distance shapes, random values and noise |
 
 ## Models, pictures and data
 
