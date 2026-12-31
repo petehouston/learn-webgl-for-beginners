@@ -104,6 +104,7 @@ A few things to know:
 | 56 | [How to Publish a WebGL App](https://blog.petehouston.com/posts/publish-webgl-app) | [`56-publish-webgl-app`](56-publish-webgl-app) | Build, compressed textures, loading screen, lost contexts, fallback and accessibility |
 | 57 | [How to Build a Photo Editor in WebGL](https://blog.petehouston.com/posts/webgl-photo-editor) | [`57-webgl-photo-editor`](57-webgl-photo-editor) | One shader for all changes, looks, curves, cropping, brush masks, undo and export |
 | 58 | [How to Build an Interactive Globe in WebGL](https://blog.petehouston.com/posts/webgl-interactive-globe) | [`58-webgl-interactive-globe`](58-webgl-interactive-globe) | Real sunlight, city lights, clouds, atmosphere, 579 cities, search, arcs and camera flights |
+| 59 | [How to Build a Terrain Explorer in WebGL](https://blog.petehouston.com/posts/webgl-terrain-explorer) | [`59-webgl-terrain-explorer`](59-webgl-terrain-explorer) | Islands from one word, erosion, rivers, detail by distance, water with reflections, flying and walking |
 
 ## Models, pictures and data
 

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skerry</title>
+    <meta name="description" content="Type a word, get an island, and fly over it." />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <canvas id="world"
+      aria-label="The island. Drag to look around, fly with W, A, S and D"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+
+    <header class="panel">
+      <h1>Skerry</h1>
+      <form id="seed" autocomplete="off">
+        <input type="text" id="word" maxlength="24" aria-label="The word that makes the island" />
+        <button>Go</button>
+        <button type="button" id="dice">Surprise me</button>
+      </form>
+      <p id="peaks"></p>
+    </header>
+
+    <aside class="panel">
+      <canvas id="map" width="360" height="360" aria-label="Map. Click to go there"></canvas>
+      <p id="numbers"></p>
+    </aside>
+
+    <footer class="panel">
+      <div class="group" role="group" aria-label="How to move">
+        <button data-mode="tour">Tour</button>
+        <button data-mode="fly">Fly</button>
+        <button data-mode="walk">Walk</button>
+      </div>
+      <label>
+        <span id="clock"></span>
+        <input type="range" id="hours" min="0" max="23.95" step="0.05" value="8.2"
+          aria-label="Time of day" />
+      </label>
+      <button id="play" aria-pressed="false">Let time pass</button>
+      <button id="tiles" aria-pressed="false">Show tiles</button>
+      <button id="photo">Take a photo</button>
+    </footer>
+
+    <p id="message" role="status"></p>
+    <p id="help">W A S D to move, E and Q for up and down, Shift is faster, H hides everything</p>
+    <div id="loading"><p>Mountains are growing</p><b><i></i></b></div>
+    <p id="fallback">Skerry needs WebGL 2, and your browser doesn't offer it.</p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
