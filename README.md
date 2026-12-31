@@ -92,6 +92,8 @@ A few things to know:
 | 44 | [Instanced Drawing in WebGL](https://blog.petehouston.com/posts/webgl-instanced-drawing) | [`44-webgl-instanced-drawing`](44-webgl-instanced-drawing) | One call for thousands of copies, a forest, and a crowd of moving cubes |
 | 45 | [Uniform Buffers in WebGL](https://blog.petehouston.com/posts/webgl-uniform-buffers) | [`45-webgl-uniform-buffers`](45-webgl-uniform-buffers) | Shared data for all shaders, the std140 layout, binding points and updates |
 | 46 | [Particles With Transform Feedback in WebGL](https://blog.petehouston.com/posts/webgl-transform-feedback-particles) | [`46-webgl-transform-feedback-particles`](46-webgl-transform-feedback-particles) | Two swapping buffers, a fountain, and a fire with sparks |
+| 47 | [How to Load 3D Models in WebGL](https://blog.petehouston.com/posts/webgl-load-3d-models) | [`47-webgl-load-3d-models`](47-webgl-load-3d-models) | An OBJ reader, a glTF loader, materials, and compressed files |
+| 48 | [How to Animate 3D Models in WebGL](https://blog.petehouston.com/posts/webgl-animate-3d-models) | [`48-webgl-animate-3d-models`](48-webgl-animate-3d-models) | Keyframes, bones, skinning in the shader, and blending two clips |
 
 ## Models, pictures and data
 
