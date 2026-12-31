@@ -2,6 +2,8 @@
 
 All the code from [Learn WebGL for Beginners](https://blog.petehouston.com/series/learn-webgl-for-beginners), a series on [my blog](https://blog.petehouston.com). It starts with one triangle and goes on to complete projects: a photo editor, an interactive globe, a terrain explorer and a 3D maze game. No 3D engine and no math package, only WebGL 2 and JavaScript. There is one folder for each post.
 
+![A turning Earth with city lights, and an airplane that follows an arc from city to city](58-webgl-interactive-globe/images/webgl-interactive-globe-flight-tour-animation.webp)
+
 ## What you will learn
 
 - **The basics:** the graphics pipeline, coordinates, state, buffers, uniforms and colors
@@ -105,6 +107,7 @@ A few things to know:
 | 57 | [How to Build a Photo Editor in WebGL](https://blog.petehouston.com/posts/webgl-photo-editor) | [`57-webgl-photo-editor`](57-webgl-photo-editor) | One shader for all changes, looks, curves, cropping, brush masks, undo and export |
 | 58 | [How to Build an Interactive Globe in WebGL](https://blog.petehouston.com/posts/webgl-interactive-globe) | [`58-webgl-interactive-globe`](58-webgl-interactive-globe) | Real sunlight, city lights, clouds, atmosphere, 579 cities, search, arcs and camera flights |
 | 59 | [How to Build a Terrain Explorer in WebGL](https://blog.petehouston.com/posts/webgl-terrain-explorer) | [`59-webgl-terrain-explorer`](59-webgl-terrain-explorer) | Islands from one word, erosion, rivers, detail by distance, water with reflections, flying and walking |
+| 60 | [How to Build a 3D Maze Game in WebGL](https://blog.petehouston.com/posts/webgl-maze-game) | [`60-webgl-maze-game`](60-webgl-maze-game) | Generated mazes, a lantern, torches with shadows, ghosts, flares, sound without files, ten levels |
 
 ## Models, pictures and data
 

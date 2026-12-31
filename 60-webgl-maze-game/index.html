@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Duskmaze</title>
+    <meta name="description" content="Ten mazes, a lantern, and something that follows you." />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <canvas id="maze" aria-label="The maze, seen through your eyes"></canvas>
+
+    <div id="hud" hidden>
+      <p><span id="hearts"></span> <span id="keys"></span></p>
+      <p id="oil"><span>Oil</span><b><i></i></b></p>
+      <p id="time"></p>
+      <button id="stop" aria-label="Pause">II</button>
+      <button id="flare">Flare</button>
+    </div>
+    <p id="message" role="status"></p>
+
+    <section id="menu" class="screen">
+      <h1>Duskmaze</h1>
+      <p>Find the keys, open the gate, and don't let them touch you.</p>
+      <div id="levels"></div>
+      <p class="keys">
+        W A S D and the mouse to walk. Shift to run, but they can hear it.
+        Click or Space for a flare that scares them away.
+      </p>
+      <button id="sound">Sound is on</button>
+    </section>
+
+    <section id="pause" class="screen" hidden>
+      <h2>Take a breath</h2>
+      <div class="row">
+        <button id="resume" class="main">Go on</button>
+        <button class="menu">All levels</button>
+      </div>
+    </section>
+
+    <section id="end" class="screen" hidden>
+      <h2 id="title"></h2>
+      <p id="result"></p>
+      <canvas id="map" width="600" height="600" aria-label="The maze and the way you walked"></canvas>
+      <div class="row">
+        <button id="next" class="main">Next level</button>
+        <button id="again">Again</button>
+        <button class="menu">All levels</button>
+      </div>
+    </section>
+
+    <p id="fallback">Duskmaze needs WebGL 2, and your browser doesn't offer it.</p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
