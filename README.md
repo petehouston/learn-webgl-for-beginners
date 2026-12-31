@@ -48,6 +48,8 @@ A few things to know:
 |---|---|---|---|
 | 1 | [How to Set Up WebGL and Draw Your First Triangle](https://blog.petehouston.com/posts/set-up-webgl-first-triangle) | [`01-set-up-webgl-first-triangle`](01-set-up-webgl-first-triangle) | An editor, a local server, a canvas and the first complete program |
 | 2 | [How the WebGL Graphics Pipeline Works](https://blog.petehouston.com/posts/webgl-graphics-pipeline) | [`02-webgl-graphics-pipeline`](02-webgl-graphics-pipeline) | The way from numbers to pixels, stage by stage |
+| 3 | [Coordinates and Clip Space in WebGL](https://blog.petehouston.com/posts/webgl-coordinates-clip-space) | [`03-webgl-coordinates-clip-space`](03-webgl-coordinates-clip-space) | From -1 to 1, pixels, the viewport, clipping and the scissor box |
+| 4 | [How State Works in WebGL](https://blog.petehouston.com/posts/webgl-state) | [`04-webgl-state`](04-webgl-state) | Why one drawing breaks another, and how to avoid it |
 
 ## Models, pictures and data
 
