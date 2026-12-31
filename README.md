@@ -64,6 +64,9 @@ A few things to know:
 | 16 | [Animation in WebGL](https://blog.petehouston.com/posts/webgl-animation) | [`16-webgl-animation`](16-webgl-animation) | The loop, delta time, clearing, pausing and reduced motion |
 | 17 | [How to Resize a WebGL Canvas](https://blog.petehouston.com/posts/resize-webgl-canvas) | [`17-resize-webgl-canvas`](17-resize-webgl-canvas) | CSS size and drawing size, sharp screens, ResizeObserver and full screen |
 | 18 | [Mouse and Keyboard Input in WebGL](https://blog.petehouston.com/posts/webgl-mouse-keyboard-touch-input) | [`18-webgl-mouse-keyboard-touch-input`](18-webgl-mouse-keyboard-touch-input) | Pointer positions, keys held down, dragging, zoom and pinch |
+| 19 | [Vectors for WebGL](https://blog.petehouston.com/posts/webgl-vectors) | [`19-webgl-vectors`](19-webgl-vectors) | Add, length, normalize, dot and cross products, each with its use |
+| 20 | [Matrices for WebGL](https://blog.petehouston.com/posts/webgl-matrices) | [`20-webgl-matrices`](20-webgl-matrices) | Multiply, order, column layout, inverse, and a matrix file by hand |
+| 21 | [How to Move and Rotate Shapes in WebGL](https://blog.petehouston.com/posts/webgl-move-rotate-scale) | [`21-webgl-move-rotate-scale`](21-webgl-move-rotate-scale) | The model matrix in 2D and 3D, turning around a point, quaternions |
 
 ## Models, pictures and data
 
