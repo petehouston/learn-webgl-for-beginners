@@ -67,6 +67,8 @@ A few things to know:
 | 19 | [Vectors for WebGL](https://blog.petehouston.com/posts/webgl-vectors) | [`19-webgl-vectors`](19-webgl-vectors) | Add, length, normalize, dot and cross products, each with its use |
 | 20 | [Matrices for WebGL](https://blog.petehouston.com/posts/webgl-matrices) | [`20-webgl-matrices`](20-webgl-matrices) | Multiply, order, column layout, inverse, and a matrix file by hand |
 | 21 | [How to Move and Rotate Shapes in WebGL](https://blog.petehouston.com/posts/webgl-move-rotate-scale) | [`21-webgl-move-rotate-scale`](21-webgl-move-rotate-scale) | The model matrix in 2D and 3D, turning around a point, quaternions |
+| 22 | [3D Shapes in WebGL](https://blog.petehouston.com/posts/webgl-3d-shapes) | [`22-webgl-3d-shapes`](22-webgl-3d-shapes) | Cube, sphere, plane, cylinder and torus with normals and coordinates |
+| 23 | [Depth Testing and Face Culling in WebGL](https://blog.petehouston.com/posts/webgl-depth-testing-face-culling) | [`23-webgl-depth-testing-face-culling`](23-webgl-depth-testing-face-culling) | The depth buffer, winding order, back faces and flickering surfaces |
 
 ## Models, pictures and data
 
