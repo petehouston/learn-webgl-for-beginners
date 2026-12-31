@@ -101,6 +101,7 @@ A few things to know:
 | 53 | [How to Debug WebGL Step by Step](https://blog.petehouston.com/posts/debug-webgl) | [`53-debug-webgl`](53-debug-webgl) | getError, shader logs, colors as a debugger, reading values and Spector.js |
 | 54 | [How to Make WebGL Run Faster](https://blog.petehouston.com/posts/webgl-performance) | [`54-webgl-performance`](54-webgl-performance) | Measuring, draw calls, state changes, culling, overdraw, textures and phones |
 | 55 | [How to Fix Common WebGL Errors](https://blog.petehouston.com/posts/webgl-common-errors) | [`55-webgl-common-errors`](55-webgl-common-errors) | Black screens, missing textures and the usual messages, with their fixes |
+| 56 | [How to Publish a WebGL App](https://blog.petehouston.com/posts/publish-webgl-app) | [`56-publish-webgl-app`](56-publish-webgl-app) | Build, compressed textures, loading screen, lost contexts, fallback and accessibility |
 
 ## Models, pictures and data
 
